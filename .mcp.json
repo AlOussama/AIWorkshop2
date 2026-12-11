@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pypsa": {
+      "command": "uvx",
+      "args": ["--from", "pypsamcp", "pypsamcp"]
+    }
+  }
+}
